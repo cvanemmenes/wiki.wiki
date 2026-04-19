@@ -16,3 +16,5 @@ Tables in the wiki:
 # Heading 2
 
 # Heading 3
+
+<img width="43" height="41" alt="Screenshot 2026-04-13 at 10 16 02" src="https://github.com/user-attachments/assets/49f48baa-ec25-4378-92ab-29c9f85745b6" />
