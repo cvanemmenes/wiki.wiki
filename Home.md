@@ -1,6 +1,7 @@
 # Table of Contents
-1. [My Topic Title](#-Heading-1)
-2. [My topic subtitle](#-Heading-3)
+1. [My Topic Title](#heading-1)
+2. [My topic subtitle](#heading-2)
+3. [My topic plain text](#heading-3)
 
 # Heading 1
 
@@ -18,6 +19,8 @@ Tables in the wiki:
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
 # Heading 2
+
+Welcome to area 2.
 
 # Heading 3
 
