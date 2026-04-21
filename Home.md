@@ -1,6 +1,8 @@
+Hello! Here you will find instructions on how to work with SimplePay's mobile app.
+
 # Table of Contents
-1. [My Topic Title](#heading-1)
-2. [My topic subtitle](#heading-2)
+1. Prerequisites
+2. How to 
 3. [My topic plain text](#heading-3)
 
 # Heading 1
