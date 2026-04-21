@@ -1,10 +1,9 @@
-## Concept
 ### Summary
-_In this section provide a brief summary of the conceptual information you plan to provide. This should allow the users to understand what they will find on this page._
+In this section, you will learn how to greet an alien.
 ### Detailed Overview
-_In this section provide the details related to your conceptual information. This should allow the users to deep dive into understanding the concept. Use appropriate graphic or video files to explain the details._
+Aliens make various sounds using "br" - from long "brrrrrrrrs" to short "brs". To make them feel welcome, say hello in their own language.
 ### Example
-_In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept._
+How are you? = "Br brrrr brr."
 
 
 ## Task
