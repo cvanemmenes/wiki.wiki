@@ -11,13 +11,13 @@ Self‑Service is part of the SimplePay app. It lets you download your payslips 
 
 ### Activate and install
 - [Activate your Self-Service profile](https://github.com/cvanemmenes/wiki/wiki/How-to-activate-your-Self%E2%80%90Service-employee-profile)
-- [Install and log into the SimplePay App]()
+- [Install and log into the SimplePay App](https://github.com/cvanemmenes/wiki/wiki/How-to-install-and-log-into-the-SimplePay-App)
 ### Payslips and tax certificates
-- [View and download payslips]()
-- [View and download tax certificates]()
+- [View and download payslips](https://github.com/cvanemmenes/wiki/wiki/How-to-view-and-download-payslips)
+- [View and download tax certificates](https://github.com/cvanemmenes/wiki/wiki/How-to-view-and-download-tax-certificates)
 ### Leave
-- [Request leave]()
-- [View leave balances]()
-- [View the leave calendar]()
+- [Request leave](https://github.com/cvanemmenes/wiki/wiki/How-to-request-leave)
+- [View leave balances](https://github.com/cvanemmenes/wiki/wiki/How-to-view-leave-balances)
+- [View the leave calendar](https://github.com/cvanemmenes/wiki/wiki/How-to-view-the-leave-calendar)
 ### Claims
-- [Submit a claim request]()
+- [Submit a claim request](https://github.com/cvanemmenes/wiki/wiki/How-to-submit-a-claim-request)
