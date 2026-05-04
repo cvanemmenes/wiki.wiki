@@ -7,10 +7,10 @@
 
 In this example, we will use Income.
 
-a. Click **Income > Overtime (1.5)**.
-b. Enter the number of hours under _**Quantity**_.
-c. Optional: _**Leave a Message**_ and/or _**Upload new file**_.
-d. Click **_Confirm_**.
+3.1. Click **Income > Overtime (1.5)**.
+3.2. Enter the number of hours under _**Quantity**_.
+3.3 Optional: _**Leave a Message**_ and/or _**Upload new file**_.
+3.4 Click **_Confirm_**.
 
 <img width="756" height="595" alt="Screenshot 2026-05-04 at 16 46 40" src="https://github.com/user-attachments/assets/13eebb90-8da4-48ab-bd4d-70728b8a74fc" />
 
