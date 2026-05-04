@@ -1,5 +1,3 @@
-# Welcome to Employee Self-Service!
-
 ## 📚 What is Self-Service?
 
 Self‑Service is part of the SimplePay app. It lets you download your payslips and tax certificates, check your leave, and send requests (like leave or claims) without asking your payroll administrator.
