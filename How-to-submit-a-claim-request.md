@@ -3,14 +3,15 @@
 <img width="772" height="596" alt="Screenshot 2026-05-04 at 16 42 28" src="https://github.com/user-attachments/assets/a3b34ef6-9ca9-4344-8fde-62d72f755cb4" />
 <br>
 <br>
-2. Select your claim type (example: Income).
+2. Select your **_Claim Type_** (for example, Income).
 <br>
 <br>
-Step 1. Click **Income > Overtime (1.5)**.<br>
-Step 2. Enter the number of hours under _**Quantity**_.<br>
-Step 3. Optional: Leave a **_Message_**_ and/or _**Upload new file**_.<br>
-Step 4. Click **_Confirm_**.<br>
+No. 1: Click **Income > Overtime (1.5)**.<br>
+No. 2: Enter the number of hours under _**Quantity**_.<br>
+No. 3,4: Optional: Leave a **_Message_**_ and/or _**Upload new file**_.<br>
+No. 5: Click **_Confirm_**.<br>
 
-<img width="756" height="595" alt="Screenshot 2026-05-04 at 16 46 40" src="https://github.com/user-attachments/assets/13eebb90-8da4-48ab-bd4d-70728b8a74fc" />
+<img width="761" height="596" alt="Screenshot 2026-05-04 at 17 22 05" src="https://github.com/user-attachments/assets/25cd56cf-ffcf-4502-8537-c8d6a94d6c2f" />
+
 
 3. 
