@@ -10,7 +10,7 @@ Self‑Service is part of the SimplePay app. It lets you download your payslips 
 > Your employer decides which Self‑Service features you can use. This means you may not see all options in the app (for example, Claims). If a menu option is missing, it is not switched on for your company. Please ask your payroll administrator for more details.
 
 ### Activate and install
-- [Activate your Self-Service profile](#sample-sample)
+- [Activate your Self-Service profile](#How-to-activate-your-Self‐Service-employee-profile)
 - [Install and log into the SimplePay App]()
 ### Payslips and tax certificates
 - [View and download payslips]()
