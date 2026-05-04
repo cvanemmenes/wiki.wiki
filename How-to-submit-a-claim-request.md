@@ -1,5 +1,4 @@
-1. Click **Requests**.
-2. Click the **+ sign > Claims icon**.
+1. Click **Requests**, then click the **+ sign > Claims icon**.
 
 <img width="772" height="596" alt="Screenshot 2026-05-04 at 16 42 28" src="https://github.com/user-attachments/assets/a3b34ef6-9ca9-4344-8fde-62d72f755cb4" />
 
