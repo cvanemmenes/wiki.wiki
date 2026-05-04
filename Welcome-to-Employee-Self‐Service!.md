@@ -11,7 +11,7 @@ Self‑Service is part of the SimplePay app. It lets you download your payslips 
 
 ### Activate and install
 - [Activate your Self-Service profile](#sample-sample)
-- [Install and log into the SimplePay App]
+- [Install and log into the SimplePay App]()
 ### Payslips and tax certificates
 - [View and download payslips]()
 - [View and download tax certificates]()
