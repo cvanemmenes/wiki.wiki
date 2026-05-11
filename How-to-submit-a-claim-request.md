@@ -7,7 +7,7 @@
 <br>
 <br>
 Step 1: Click **Income**.<br>
-Step 2: Click **Overtime (1.5)**.<br>
+Step 2: Click the relevant item (for example, **Overtime (1.5)**.<br>
 Step 3: Enter the number of hours under **_Quantity_**.<br>
 Step 4: Optional: Leave a **_Message_**.<br>
 Step 5: Optional: **_Upload new file_**.<br>
