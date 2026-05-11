@@ -6,12 +6,12 @@
 2. Select your **_Claim Type_** (for example, Income).
 <br>
 <br>
-No. 1: Click **Income**.<br>
-No. 2: Click **Overtime (1.5)**.<br>
-No. 3: Enter the number of hours under **_Quantity_**.<br>
-No. 4: Optional: Leave a **_Message_**.<br>
-No. 5: Optional: **_Upload new file_**.<br>
-No. 6: Click **_Confirm_**.<br>
+Step 1: Click **Income**.<br>
+Step 2: Click **Overtime (1.5)**.<br>
+Step 3: Enter the number of hours under **_Quantity_**.<br>
+Step 4: Optional: Leave a **_Message_**.<br>
+Step 5: Optional: **_Upload new file_**.<br>
+Step 6: Click **_Confirm_**.<br>
 <br>
 <img width="761" height="596" alt="Screenshot 2026-05-04 at 17 22 05" src="https://github.com/user-attachments/assets/25cd56cf-ffcf-4502-8537-c8d6a94d6c2f" />
 
